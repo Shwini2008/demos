@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديمو — ٣ مواقع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--ink:#f2f4f7;--dim:#9aa3b2;--a:#d8a75a;--b:#0f6f5c;--c:#d8ff3e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+.wrap{max-width:1000px;margin:0 auto;padding:56px 22px 64px}
+h1{font-family:"Tajawal",sans-serif;font-size:clamp(1.9rem,5vw,3rem);margin:0 0 10px;font-weight:900}
+p.sub{color:var(--dim);margin:0 0 38px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px;transition:transform .2s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-4px)}
+.n{font-family:"Tajawal",sans-serif;font-weight:900;font-size:1.5rem;letter-spacing:.08em}
+.nawara .n{color:var(--a)}
+.mizan .n{color:#6fd3bd}
+.adasa .n{color:var(--c)}
+.desc{color:var(--dim);font-size:.88rem;margin-top:8px;min-height:52px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.tag{font-size:.7rem;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--dim)}
+.go{margin-top:16px;font-size:.8rem;color:var(--ink)}
+footer{margin-top:40px;color:#6b7280;font-size:.78rem}
+@media (max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:36px 18px 48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ثلاثة مواقع ديمو</h1>
+  <p class="sub">صفحات HTML/CSS/JS مكتوبة من الصفر، كل واحدة ستايل مختلف. متجاوبة على ٣٧٥ و٧٦٨ و١٤٤٠.</p>
+  <div class="grid">
+    <a class="card nawara" href="nawara/">
+      <div class="n">NAWARA</div>
+      <p class="desc">كافيه ومحمصة قهوة عربية: هيرو، قائمة بأسعار، حكاية التحميص، حجز طاولة، جاليري.</p>
+      <div class="tags"><span class="tag">RTL</span><span class="tag">حجز</span><span class="tag">جاليري</span></div>
+      <div class="go">افتح الموقع ←</div>
+    </a>
+    <a class="card mizan" href="mizan/">
+      <div class="n">MIZAN</div>
+      <p class="desc">متجر منتجات: بحث، تصنيفات بتفلتر، كروت بتقييمات وأسعار، وسلة بتجمع وتشيل.</p>
+      <div class="tags"><span class="tag">سلة</span><span class="tag">فلترة</span><span class="tag">تقييمات</span></div>
+      <div class="go">افتح الموقع ←</div>
+    </a>
+    <a class="card adasa" href="adasa/">
+      <div class="n">ADASA</div>
+      <p class="desc">بورتفوليو تصوير: هيرو تايبوغرافي، جريد أعمال، عن الاستوديو، باقات أسعار، وصفحة مشروع.</p>
+      <div class="tags"><span class="tag">بورتفوليو</span><span class="tag">باقات</span><span class="tag">مشروع</span></div>
+      <div class="go">افتح الموقع ←</div>
+    </a>
+  </div>
+  <footer>ديمو للعرض — مفيش بيانات حقيقية ولا عمليات دفع.</footer>
+</div>
+</body>
+</html>
